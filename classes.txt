@@ -1,0 +1,3 @@
+tutor1,Form 5,bio,150,MON 1PM
+tutor1,Form 5,phy,150,MON 3PM
+tutor1,Form 5,chem,150,MON 5PM

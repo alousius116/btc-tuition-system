@@ -1,0 +1,6 @@
+admin1,ad111,admin
+reception1,rec111,receptionist
+tutor1,tut11,tutor
+student1,stud111,student
+ABI,ABI123,tutor
+kee,000,student
